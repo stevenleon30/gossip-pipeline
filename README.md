@@ -29,7 +29,7 @@ Each agent hands structured JSON to the next.
 
 ## Sample output
 
-From an earlier run on Sol de Janeiro Bum Bum Cream (Claude Sonnet 4.6):
+From an earlier run on Sol de Janeiro Bum Bum Cream (claude-sonnet-5-5):
 
 - Gossip angle: "The scent is so powerful strangers confront you about it in public"
 - Script lines: *"caramel? vanilla? the tears of angels?"* and *"you WILL be perceived"*
